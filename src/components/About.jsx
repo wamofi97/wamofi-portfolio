@@ -176,7 +176,7 @@ export default function About() {
             create meaningful work.
           </p>
 
-          <div className="fixed bottom-0 z-20 mx-auto h-[6vh] w-full overflow-hidden">
+          <div className="pointer-events-none fixed bottom-0 z-20 mx-auto h-[6vh] w-full overflow-hidden">
             <div
               className={`${done ? "translate-x-[40%] opacity-100" : "-translate-x-full opacity-0"} absolute w-full max-w-5xl cursor-pointer text-4xl transition-all duration-[1500ms] ease-out sm:text-5xl`}
             >
@@ -186,7 +186,7 @@ export default function About() {
                     play();
                     setIsPlaying(true);
                   }}
-                  className={`${isPlaying && "hidden"} `}
+                  className={`${isPlaying ? "hidden" : ""} pointer-events-auto`}
                 >
                   🎸
                 </span>
@@ -195,7 +195,7 @@ export default function About() {
                     pause();
                     setIsPlaying(false);
                   }}
-                  className={`${isPlaying ? "animate-wave" : "hidden"}`}
+                  className={`${isPlaying ? "animate-wave" : "hidden"} pointer-events-auto`}
                 >
                   🎸
                 </span>
