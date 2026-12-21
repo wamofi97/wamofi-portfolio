@@ -61,7 +61,7 @@ const educations = [
     title: "User Experience Design Bootcamp",
     company: "General Assembly",
     logo: generalassembly,
-    year: "Aug 2023 – Dec 2023",
+    year: "2022",
   },
   {
     title: "Bachelor of Engineering (Aerospace Engineering) (Honours)",

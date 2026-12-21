@@ -126,26 +126,31 @@ export function Header({ activeSection }) {
             </div>
             {/* <ThemeToggle/> */}
             <div className="flex items-center justify-center gap-8">
-              <button
+              <a
                 href="https://github.com/wamofi97"
+                aria-label="GitHub"
                 target="_blank"
+                rel="noopener noreferrer"
                 className="transition-colors"
               >
                 <Github className="h-8 w-8" />
-              </button>
-              <button
+              </a>
+              <a
                 href="https://linkedin.com/in/wanfirdausfauzi"
+                aria-label="LinkedIn"
                 target="_blank"
+                rel="noopener noreferrer"
                 className="transition-colors"
               >
                 <Linkedin className="h-8 w-8" />
-              </button>
-              <button
+              </a>
+              <a
                 href="mailto:wamofi.dev@gmail.com"
+                aria-label="Email"
                 className="transition-colors"
               >
                 <Mail className="h-8 w-8" />
-              </button>
+              </a>
             </div>
           </div>
         </div>
